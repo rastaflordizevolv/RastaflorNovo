@@ -1,0 +1,2 @@
+ALTER TABLE public.bugs_reportados DROP CONSTRAINT IF EXISTS bugs_reportados_status_check;
+ALTER TABLE public.bugs_reportados ADD CONSTRAINT bugs_reportados_status_check CHECK (status IN ('aberto', 'em_andamento', 'solucionado'));

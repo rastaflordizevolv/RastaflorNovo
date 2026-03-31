@@ -1,0 +1,1 @@
+ALTER TABLE public.users ADD COLUMN limite_contas integer DEFAULT NULL;
